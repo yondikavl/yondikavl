@@ -68,15 +68,6 @@ I enjoy exploring new technologies, solving problems, and building applications 
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yondikavl&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yondikavl&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p>
-
----
-
 <p align="center">
   <i>Always learning, always building.</i> 🚀
 </p>
